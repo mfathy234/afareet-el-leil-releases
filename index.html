@@ -3,23 +3,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>عفاريت الليل · Afareet El Leil</title>
-<meta property="og:image" content="https://mfathy234.github.io/afareet-el-leil-releases/images/title.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="images/icon-512.png">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<meta name="description" content="Nine nights against the spirits of Cairo. Play in the browser or on Android.">
+<meta property="og:title" content="عفاريت الليل · Afareet El Leil">
+<meta property="og:image" content="https://mfathy234.github.io/afareet-el-leil-releases/images/sultan.jpg">
 <style>
 body{background:#0f1328;color:#ece6da;text-align:center;font:clamp(18px,2.6vw,24px)/1.5 "Segoe UI",Tahoma,Arial,sans-serif;margin:0 auto;max-width:960px;padding:3vh 3vw}
-h1{color:#f2b531;font-size:clamp(34px,6vw,60px);margin:.3em 0 0}
-img{display:block;width:100%;border-radius:14px;margin:14px 0}
+h1{color:#f2b531;font-size:clamp(34px,6vw,60px);margin:.2em 0 0}
+h2{color:#f2b531;font-size:clamp(22px,3.4vw,32px);margin:1.6em 0 .2em}
+.logo{width:96px;height:96px;border-radius:22px;display:block;margin:0 auto;box-shadow:0 0 28px #2f8f8c88}
+img.shot{display:block;width:100%;border-radius:14px;margin:14px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid img.shot{margin:0}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
 a{color:inherit}strong{display:inline-block;background:#f2b531;color:#1a1320;border-radius:40px;padding:10px 34px;margin:6px}
-small{color:#a59f93;font-size:15px}footer{font-size:15px;margin:28px;color:#8f897d}
+p{margin:.4em 0}small{color:#a59f93;font-size:15px}footer{font-size:15px;margin:28px;color:#8f897d}
 </style>
 <main>
+<img class="logo" src="images/icon-512.png" alt="El Mared">
 <h1>عفاريت الليل</h1>
-<p dir="ltr">Afareet El Leil · six nights, six spirits, one Cairo</p>
-<a href="play/"><img src="images/title.jpg" alt="Afareet El Leil main menu"></a>
+<p>تسع ليالي ضد عفاريت القاهرة · <span dir="ltr">Nine nights against the spirits of Cairo</span></p>
+<a href="play/"><img class="shot" src="images/sultan.jpg" alt="Sultan of the Afareet winding up in the ruined Citadel"></a>
 <a href="play/"><strong>العب دلوقتي · Play now</strong></a>
 <a href="https://github.com/mfathy234/afareet-el-leil-releases/releases/latest/download/AfareetElLeil.apk"><strong>أندرويد APK · Android</strong></a>
-<p><small dir="ltr">Web: a desktop browser with a keyboard, or Chrome on a phone (touch controls). About 110 MB loads the first time.<br>
-Keys: WASD move · Space jump · Shift dash · J / click attack · Esc pause</small></p>
-<img src="images/fight.jpg" alt="Night 5 in rage: lava rings around Ghoul El Maqaber">
+<p><small dir="ltr">Web: a desktop browser with a keyboard, or Chrome on a phone (touch controls).<br>
+Keys: WASD move · Space jump · Shift dash · J attack · K heavy · Esc pause<br>
+Android: download the APK and allow installs from your browser. If it lags, set Settings › Quality to Low.</small></p>
+
+<h2>تسع عفاريت · <span dir="ltr">Nine bosses</span></h2>
+<p dir="ltr">El Mared, El Tannoura, Abu Regl, En-Nadaha, the Ghoul, the Sultan, and new: Umm El-Shu'ur, Er-Rasad and Es-Salaawa.</p>
+<div class="grid">
+<img class="shot" src="images/umm_shuur.jpg" alt="Umm El-Shu'ur in rage at the water wheel">
+<img class="shot" src="images/mared.jpg" alt="El Mared in rage on the rooftops">
+</div>
+
+<h2>ساحات وأوض · <span dir="ltr">Arenas and rooms</span></h2>
+<p dir="ltr">Two rooms, then the boss, every night. Broken ground over a dark chasm, nine arenas from the rooftops to Saqqara.</p>
+<div class="grid">
+<img class="shot" src="images/cemetery.jpg" alt="The Ghoul's cemetery arena">
+<img class="shot" src="images/monsters.jpg" alt="A big wave of spirits in a room">
+</div>
+
+<h2>نور وأدهم · <span dir="ltr">The heroes</span></h2>
+<p dir="ltr">Pick Nour or Adham, four weapons, outfits, hair and colours.</p>
+<img class="shot" src="images/hero.jpg" alt="Nour's heavy attack">
 </main>
-<footer>Demo v0.1 · made with Godot · <a href="https://github.com/mfathy234/afareet-el-leil-releases">GitHub</a></footer>
+<footer dir="ltr">v0.2.0 · made with Godot · original art with CC0 models and textures (Quaternius, KayKit, Poly Haven) · <a href="https://github.com/mfathy234/afareet-el-leil-releases">GitHub</a></footer>
 </html>
